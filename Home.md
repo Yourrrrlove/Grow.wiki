@@ -1,1 +1,1 @@
-https://github.com/jimyho-msn/P54/blob/master/lianjia.csv
+https://raw.githubusercontent.com/jimyho-msn/P54/master/lianjia.csv
